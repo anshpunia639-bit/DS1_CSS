@@ -1,8 +1,36 @@
-div{
-    box-sizing: border-box;
-    height: 100px;
-    width: 100px;
-    padding: 5px;
-    margin: 10px;
+.container{
+    display: grid;
+    height: 400px;
+    width: 800px;
     border: 1px solid black;
+
+    grid-template-columns: repeat(4,1fr);
+    grid-template-areas: "header header header header"
+    "main main . sidebar"
+    "footer footer footer footer";
+}
+.item{
+    /* height: 100px;
+    width: 100px; */
+    border: 1px solid black;
+    background-color: blue;
+    text-align: center;
+    /* line-height: 100px; */
+}
+.item1{
+    grid-area: header;
+    background-color: red;
+}
+.item2{
+    grid-area: main;
+    background-color: yellow;
+}
+.item3{
+    grid-area:sidebar;
+    background-color:green ;
+}
+.item4{
+    grid-area: footer;
+    background-color: blue;
+
 }
